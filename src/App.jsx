@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 function App() {
   const [name, setName] = useState("");

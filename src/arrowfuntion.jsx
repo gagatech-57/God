@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import "./index.css";
+import "./index.css";import { SpeedInsights } from "@vercel/speed-insights/next"
 
 function Arrow() {
   const [task, setTask] = useState("");
